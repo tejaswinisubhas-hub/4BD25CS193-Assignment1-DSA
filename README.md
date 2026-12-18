@@ -1,7 +1,6 @@
 DSA Assignment 1
 
 About
-
 This repository contains my Data Structures and Algorithms (DSA) assignment programs.
 
 Subject Details
